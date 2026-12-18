@@ -40,6 +40,22 @@ No subject-identifying information is included (cohort means + anonymous individ
 | `s14i_ilc_ff_convergence.png` | Results III | ILC feedforward convergence |
 | `s14f_convergence_spiral_statespace.png` | Results III | 2-state convergence spiral (eigenvalue) |
 
+## Note figures — feedback noise and ILC design rationale
+
+Figures embedded in the P1 design and analysis notes. One anonymous participant unless the title says otherwise; the historical N=4 cohort uses S1–S4.
+
+| File | Topic | Evidence scope |
+|------|-------|----------------|
+| `20261002_llc_noise_verified_force_error_psd.png` | Feedback noise | Median force-error PSD, 14 recordings of one participant, raw vs filtered |
+| `20261002_llc_noise_verified_one_stride_broad_jitter.png` | Feedback noise | One recorded stride split at 8 Hz; recorded signals only |
+| `20261002_llc_noise_verified_motor_path_psd.png` | Feedback noise | Median motor-path PSD, front and back cable |
+| `20261002_llc_noise_ilc_learning_growth.png` | ILC learning memory | Frozen-record reconstruction of learned target, coefficients and applied target |
+| `20261002_llc_noise_rate_projection_one_stride.png` | ILC learning memory | One recorded stride: learned vs rate-projected target; candidate is not a physical outcome |
+| `20261002_llc_noise_verified_candidate_command_replay.png` | Candidate settings | Fixed-record command replay, 28 session/cable pairs; no plant outcome prediction |
+| `20261010_design_rationale_01_original_selection.png` | ILC design rationale | Original AP tuning, one participant, one trial; offline fit diagnostics |
+| `20261010_design_rationale_02_historical_alternatives.png` | ILC design rationale | Historical controller candidates, one participant; not current-version validation |
+| `20261010_design_rationale_03_repeatability_by_speed.png` | ILC design rationale | Historical feedback-only mean-profile share by speed, N=4 (S1–S4) |
+
 ## 2026-07-24 lab meeting
 
 Slide-ready opaque PNGs are listed below. Most also have a
